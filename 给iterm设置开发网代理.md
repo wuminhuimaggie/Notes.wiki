@@ -1,2 +1,2 @@
-export http_proxy=http://dev-proxy.oa.com:8080 
-export https_proxy=$http_proxy
+export http_proxy=http://dev-proxy.oa.com:8080   
+export https_proxy=$http_proxy  
